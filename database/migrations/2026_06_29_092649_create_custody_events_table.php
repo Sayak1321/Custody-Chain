@@ -22,6 +22,8 @@ return new class extends Migration
             $table->string('current_hash',64);
             $table->timestamp('created_at')->useCurrent();
         });
+
+       
     }
 
     /**

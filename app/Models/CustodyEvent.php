@@ -28,4 +28,5 @@ class CustodyEvent extends Model
     {
         return $this->belongsTo(User::class, 'to_user_id');
     }
+    public $timestamps = false;
 }
